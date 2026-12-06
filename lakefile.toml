@@ -1,0 +1,11 @@
+name = "rtl2lean"
+defaultTargets = ["RTL2Lean"]
+
+[[lean_lib]]
+name = "RTL2Lean"
+precompileModules = true
+
+[[lean_lib]]
+name = "CounterExample"
+srcDir = "examples"
+roots = ["Counter", "CheckCounter"]
